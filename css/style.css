@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fffaf5;
+}
+
+/* HERO */
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  color: white;
+}
+
+.hero-overlay {
+  background-color: rgba(139, 69, 19, 0.55); /* brun chaud */
+  height: 100%;
+  width: 100%;
+}
+
+/* TITRES */
+.section-title {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* CARTES MENU */
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.price {
+  color: #e67e22;
+  font-weight: bold;
+}
+
+/* A PROPOS */
+.about-section {
+  background-color: #fff1e6;
+  padding: 60px 0;
+}
+
+/* FOOTER */
+footer {
+  background-color: #2c1b12;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer i {
+  margin: 0 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
